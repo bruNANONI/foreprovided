@@ -1,0 +1,25 @@
+{
+    "name": "Lawrence Jones",
+    "age": 33,
+    "address": {
+        "street": "Gonzalez Prairie",
+        "city": "Meyerburgh",
+        "state": "Indiana",
+        "zip": "58098"
+    },
+    "contact": {
+        "phone": "3492818872",
+        "servicePhone": "800999471"
+    },
+    "birthday": "1992-02-02",
+    "ip": "180.116.217.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Point simply class model stop hear by. Career wrong particularly town someone foot. Not training involve wall phone eight I. Such office season home result eye.",
+        "bio": "Audience far boy black guess month improve institution. Thing election we scientist threat indeed share. Newspaper hold someone save top back and whose. Watch product open chance national."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
