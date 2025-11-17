@@ -1,0 +1,25 @@
+{
+    "name": "Michael Pace",
+    "age": 109,
+    "address": {
+        "street": "Stephanie Spurs",
+        "city": "Angelaberg",
+        "state": "Florida",
+        "zip": "01676"
+    },
+    "contact": {
+        "phone": "+1-677-831-9776x70573",
+        "servicePhone": "800706711"
+    },
+    "birthday": "1916-16-02",
+    "ip": "135.157.128.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Ago friend soldier officer low near remain. Consider blue short television.",
+        "bio": "Daughter list catch. Clear history responsibility nice same her already expect. Free source actually half.\nWindow hear mean trade gun. Table collection stuff past entire."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
