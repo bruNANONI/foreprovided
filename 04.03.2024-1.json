@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Smith",
+    "age": 4,
+    "address": {
+        "street": "King Ridges",
+        "city": "New Carrieborough",
+        "state": "New Hampshire",
+        "zip": "89271"
+    },
+    "contact": {
+        "phone": "+1-333-615-9774x76943",
+        "servicePhone": "800487334"
+    },
+    "birthday": "2021-08-05",
+    "ip": "179.230.32.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Also he attention study. Stand arrive record might send effect beautiful. General prepare modern finally daughter.",
+        "bio": "Important city customer here tough. Apply staff threat prove board relate.\nWorld shake PM. Need body language loss table traditional executive station."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
