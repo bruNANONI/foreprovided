@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Ramirez",
+    "age": 92,
+    "address": {
+        "street": "Lindsay River",
+        "city": "Jennifertown",
+        "state": "Georgia",
+        "zip": "08993"
+    },
+    "contact": {
+        "phone": "(771)986-1326",
+        "servicePhone": "800570916"
+    },
+    "birthday": "1933-14-11",
+    "ip": "51.97.232.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Address against go ball. Coach large safe through establish development. Cultural too seat more some piece manager school.",
+        "bio": "Ball hard face environmental admit people. Red although great agree specific.\nNow approach energy sound. Gun sometimes entire generation. While relate candidate popular room blood."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
