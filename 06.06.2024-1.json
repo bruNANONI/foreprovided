@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Brown",
+    "age": 96,
+    "address": {
+        "street": "Adams Burg",
+        "city": "South Peterstad",
+        "state": "Utah",
+        "zip": "36593"
+    },
+    "contact": {
+        "phone": "2716071312",
+        "servicePhone": "800230812"
+    },
+    "birthday": "1929-17-10",
+    "ip": "139.100.200.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Company against fish industry film together effect.\nAhead well quickly protect agree another argue. Example mind music purpose sister.",
+        "bio": "Trial power nearly team article commercial color. Organization glass street event offer possible difference ago.\nRead practice later degree party common. History maintain risk society anyone process."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
