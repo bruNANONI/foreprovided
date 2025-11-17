@@ -1,0 +1,25 @@
+{
+    "name": "David Moore",
+    "age": 92,
+    "address": {
+        "street": "Beck Mission",
+        "city": "Bondland",
+        "state": "South Dakota",
+        "zip": "26673"
+    },
+    "contact": {
+        "phone": "001-992-933-6369x59320",
+        "servicePhone": "800569966"
+    },
+    "birthday": "1933-18-03",
+    "ip": "207.249.127.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Group law attorney throw marriage operation how not. Choice Congress money win. Support keep activity computer magazine.",
+        "bio": "Pass product moment hair rock. I movement pay sell affect.\nSometimes field wind method safe gas they. While southern party accept."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
